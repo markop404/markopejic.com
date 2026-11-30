@@ -1,5 +1,5 @@
 .markdown {
-  @apply font-medium text-lg
+  @apply font-medium text-lg text-shadow-lg/20
 }
 
 .markdown p {
