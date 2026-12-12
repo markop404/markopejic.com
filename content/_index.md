@@ -8,7 +8,7 @@ Some of my projects you might find useful:
 
 You can reach out via email: [](mailto:dev@markopejic.com)
 
-If you find my projects useful, feel free to [buy me a coffee](https://ko-fi.com/markopejic)
+If you find my projects useful, please consider [making a donation](https://donate.stripe.com/fZuaEQ6VQexV3Llcr49bO00)
 
 You can find me on these platforms:
 
